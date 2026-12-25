@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Chi tiết công thức | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <nav class="detail-breadcrumb" aria-label="Đường dẫn">
+        <div class="container detail-breadcrumb-inner">
+            <a href="index.html">Trang chủ</a>
+            <span aria-hidden="true">›</span>
+            <a href="recipes.html">Công thức</a>
+            <span aria-hidden="true">›</span>
+            <span data-detail-breadcrumb-title aria-current="page">Đang tải...</span>
+        </div>
+    </nav>
+    <main>
+        <section class="section">
+            <div class="container">
+                <div class="recipe-hero">                <img data-recipe-image src="" alt="">
+                <div><span class="eyebrow" data-recipe-category>Đang tải công thức...</span>
+                    <h1 data-recipe-title>Đang tải...</h1>
+                    <p data-recipe-summary></p>
+                    <div class="recipe-facts">
+                        <div class="fact"><strong data-recipe-total-time>—</strong><span>Tổng thời gian</span></div>
+                        <div class="fact"><strong data-recipe-level>—</strong><span>Độ khó</span></div>
+                        <div class="fact"><strong data-recipe-servings>—</strong><span>Khẩu phần</span></div>
+                    </div>
+                    <div class="hero-buttons"><button type="button" data-favorite data-recipe-detail-favorite aria-label="Lưu công thức" aria-pressed="false">♡ Lưu công
+                            thức</button><button class="btn-outline" type="button" data-print>In công thức</button></div>
+                    </div>
+                </div>
+                <div class="content-box hidden" data-recipe-access>
+                    <h2>Công thức có tính phí</h2>
+                    <p>Đăng nhập hoặc tạo tài khoản để xem nguyên liệu và cách thực hiện.</p>
+                    <a class="btn" data-recipe-login href="login.html">Đăng nhập để xem</a>
+                    <a class="btn btn-outline" data-recipe-register href="register.html">Đăng ký tài khoản</a>
+                </div>
+                <div class="detail-grid" style="margin-top:35px">
+                    <div>
+                        <div data-recipe-content>
+                            <div class="content-box">
+                                <h2>Nguyên liệu</h2>
+                                <ul class="ingredients" data-recipe-ingredients aria-label="Danh sách nguyên liệu">
+                                    <li class="notice">Đang tải nguyên liệu...</li>
+                                </ul>
+                            </div>
+                            <div class="content-box">
+                                <h2>Cách thực hiện</h2>
+                                <div class="steps" data-recipe-steps>
+                                    <p class="notice">Đang tải các bước thực hiện...</p>
+                                </div>
+                            </div>
+                            <div class="content-box hidden" data-recipe-chef-tip-section>
+                                <h2>Bí quyết đầu bếp</h2>
+                                <p data-recipe-chef-tip></p>
+                            </div>
+                        </div>
+                        <div class="content-box">
+                            <h2>Đánh giá công thức</h2>
+                            <p data-recipe-review-summary>Đang tải đánh giá...</p>
+                            <div data-recipe-reviews><p class="notice">Đang tải đánh giá...</p></div>
+                            <form data-recipe-review-form>
+                                <div class="course-review-row">
+                                    <div class="course-review-field">
+                                        <label for="recipe-rating">Điểm đánh giá</label>
+                                        <select class="field" id="recipe-rating" name="rating" required>
+                                            <option value="5">5 - Rất tốt</option>
+                                            <option value="4">4 - Tốt</option>
+                                            <option value="3">3 - Bình thường</option>
+                                            <option value="2">2 - Khá tệ</option>
+                                            <option value="1">1 - Tệ</option>
+                                        </select>
+                                    </div>
+
+                                    <div class="course-review-field">
+                                        <label for="recipe-review-content">Nhận xét</label>
+                                        <textarea class="field" id="recipe-review-content" name="content"
+                                            rows="1" placeholder="Chia sẻ cảm nhận của bạn" required></textarea>
+                                    </div>
+
+                                    <button class="btn" type="submit">Gửi đánh giá</button>
+                                </div>
+                                <p class="form-error hidden" data-review-error role="alert"></p>
+                            </form>
+                        </div>
+                    </div>
+                    <aside class="side-card">
+                        <h3>Thông tin công thức</h3>
+                        <div class="info-row"><span>Chuẩn bị</span><strong data-recipe-prep-time>—</strong></div>
+                        <div class="info-row"><span>Nấu</span><strong data-recipe-cook-time>—</strong></div>
+                        <div class="info-row"><span>Khẩu phần</span><strong data-recipe-servings>—</strong></div>
+                        <div class="info-row"><span>Năng lượng</span><strong data-recipe-calories>Chưa cập nhật</strong></div><a class="btn"
+                            href="recipes.html">Khám phá món khác</a>
+                    </aside>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand" href="index.html">Meal<span>icious</span></a>
+                    <p>Nấu ăn đơn giản, sống trọn đam mê. Khám phá công thức và học hỏi từ những đầu bếp giàu kinh
+                        nghiệm.</p>
+                </div>
+                <div>
+                    <h4>Khám phá</h4>
+                    <div class="footer-links"><a href="courses.html">Khóa học</a><a href="chefs.html">Đầu bếp</a><a
+                            href="recipes.html">Thư viện công thức</a></div>
+                </div>
+                <div>
+                    <h4>Dành cho bạn</h4>
+                    <div class="footer-links"><a class="profile-nav hidden" href="profile.html">Hồ sơ cá nhân</a><a
+                            href="login.html">Đăng nhập</a><a href="register.html">Đăng ký tài khoản</a><a
+                            href="recipes.html">Món ăn nổi bật</a></div>
+                </div>
+                <div>
+                    <h4>Liên hệ</h4>
+                    <p>hello@mealicious.example</p>
+                    <p>Đà Nẵng, Việt Nam</p>
+                </div>
+            </div>
+            <div class="copyright"></div>
+        </div>
+    </footer>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script>document.querySelectorAll(".nav a").forEach(a => { if (a.getAttribute("href") === "recipes.html") a.classList.add("active") });</script>
+</body>
+
+</html>

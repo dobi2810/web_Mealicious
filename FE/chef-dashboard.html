@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Kênh đầu bếp | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <main class="chef-dashboard">
+        <section class="chef-hero">
+            <div class="container chef-hero-inner">
+                <div>
+                    <span class="eyebrow">Không gian sáng tạo</span>
+                    <h1>Xin chào, <span data-chef-name>đầu bếp</span></h1>
+                    <p data-chef-title>Quản lý nội dung và chia sẻ kinh nghiệm nấu ăn của bạn.</p>
+                </div>
+                <div class="chef-hero-mark" aria-hidden="true">✦</div>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="chef-stats">
+                    <article class="chef-stat-card"><span>Công thức</span><strong data-stat-recipes>—</strong><small>nội dung bạn đã tạo</small></article>
+                    <article class="chef-stat-card"><span>Khóa học</span><strong data-stat-courses>—</strong><small>khóa học bạn phụ trách</small></article>
+                    <article class="chef-stat-card"><span>Đã xuất bản</span><strong data-stat-published>—</strong><small>công thức và khóa học</small></article>
+                </div>
+
+                <div class="chef-workspace">
+                    <aside class="chef-sidebar">
+                        <span class="eyebrow">Kênh đầu bếp</span>
+                        <button class="chef-tab active" type="button" data-chef-tab="overview">Tổng quan</button>
+                        <button class="chef-tab" type="button" data-chef-tab="courses">Khóa học</button>
+                        <button class="chef-tab" type="button" data-chef-tab="recipes">Công thức</button>
+                        <a class="chef-sidebar-link" href="courses.html">Xem website học viên <span>↗</span></a>
+                    </aside>
+
+                    <div class="chef-content">
+                        <section class="chef-panel" data-chef-panel="overview">
+                            <div class="chef-panel-heading">
+                                <div><span class="eyebrow">Bảng điều khiển</span><h2>Tổng quan nội dung</h2></div>
+                                <span class="chef-status-note">Nội dung mới sẽ ở trạng thái bản nháp</span>
+                            </div>
+                            <div class="chef-overview-grid">
+                                <article class="chef-overview-card">
+                                    <span class="chef-overview-icon">▤</span>
+                                    <h3>Chia sẻ công thức</h3>
+                                    <p>Thêm nguyên liệu, thời gian chuẩn bị và từng bước thực hiện.</p>
+                                    <button class="btn btn-outline" type="button" data-chef-open-tab="recipes">Tạo công thức</button>
+                                </article>
+                                <article class="chef-overview-card">
+                                    <span class="chef-overview-icon">▶</span>
+                                    <h3>Xây dựng khóa học</h3>
+                                    <p>Tạo khóa học và bổ sung bài học, mô tả cùng liên kết video.</p>
+                                    <button class="btn" type="button" data-chef-open-tab="courses">Tạo khóa học</button>
+                                </article>
+                            </div>
+                            <div class="chef-recent">
+                                <h3>Nội dung cập nhật gần đây</h3>
+                                <div data-chef-recent-list><p class="notice">Đang tải dữ liệu...</p></div>
+                            </div>
+                        </section>
+
+                        <section class="chef-panel hidden" data-chef-panel="courses">
+                            <div class="chef-panel-heading">
+                                <div><span class="eyebrow">Đào tạo trực tuyến</span><h2>Khóa học của tôi</h2></div>
+                                <button class="btn" type="button" data-open-course-form>Tạo khóa học</button>
+                            </div>
+                            <div class="chef-list" data-chef-course-list><p class="notice">Đang tải khóa học...</p></div>
+                            <dialog class="chef-dialog" data-course-dialog aria-labelledby="course-form-title">
+                                <form class="chef-form" data-course-form>
+                                    <div class="chef-form-heading"><div><span class="eyebrow">Khóa học mới</span><h3 id="course-form-title">Thông tin khóa học</h3></div><button class="icon-button" type="button" data-close-course-form aria-label="Đóng">×</button></div>
+                                    <div class="chef-form-grid">
+                                        <label>Tên khóa học<input name="title" maxlength="180" required></label>
+                                        <label>Đường dẫn<input name="slug" maxlength="200" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" required><small>Chỉ chữ thường, số và dấu gạch ngang.</small></label>
+                                        <label>Danh mục<select name="categoryId" data-course-categories required></select></label>
+                                        <label>Trình độ<select name="level"><option value="beginner">Cơ bản</option><option value="intermediate">Trung cấp</option><option value="advanced">Nâng cao</option></select></label>
+                                        <label>Giá (VND)<input name="priceAmount" type="number" min="0" step="1000" value="0" required></label>
+                                        <label>Thời lượng (phút)<input name="durationMinutes" type="number" min="0" value="0" required></label>
+                                        <label class="chef-form-wide">Mô tả ngắn<textarea name="summary" rows="2" maxlength="10000"></textarea></label>
+                                        <label class="chef-form-wide">Mô tả chi tiết<textarea name="description" rows="4" maxlength="20000"></textarea></label>
+                                        <label class="chef-form-wide">URL ảnh khóa học<input name="imageUrl" type="url" maxlength="2048" placeholder="https://..."></label>
+                                    </div>
+                                    <p class="chef-form-hint">Khóa học được lưu ở trạng thái bản nháp. Quản trị viên cần duyệt trước khi học viên nhìn thấy.</p>
+                                    <p class="form-error hidden" data-course-error role="alert"></p>
+                                    <button class="btn" type="submit">Lưu bản nháp khóa học</button>
+                                </form>
+                            </dialog>
+                        </section>
+
+                        <section class="chef-panel hidden" data-chef-panel="recipes">
+                            <div class="chef-panel-heading">
+                                <div><span class="eyebrow">Thư viện món ngon</span><h2>Công thức của tôi</h2></div>
+                                <button class="btn" type="button" data-open-recipe-form>Tạo công thức</button>
+                            </div>
+                            <div class="chef-list" data-chef-recipe-list><p class="notice">Đang tải công thức...</p></div>
+                            <dialog class="chef-dialog" data-recipe-dialog aria-labelledby="recipe-form-title">
+                                <form class="chef-form" data-recipe-form>
+                                    <div class="chef-form-heading"><div><span class="eyebrow">Công thức mới</span><h3 id="recipe-form-title">Thông tin món ăn</h3></div><button class="icon-button" type="button" data-close-recipe-form aria-label="Đóng">×</button></div>
+                                    <div class="chef-form-grid">
+                                        <label>Tên công thức<input name="title" maxlength="180" required></label>
+                                        <label>Đường dẫn<input name="slug" maxlength="200" pattern="[a-z0-9]+(?:-[a-z0-9]+)*" required><small>Chỉ chữ thường, số và dấu gạch ngang.</small></label>
+                                        <label>Danh mục<select name="categoryId" data-recipe-categories required></select></label>
+                                        <label>Độ khó<select name="difficulty"><option value="easy">Dễ</option><option value="medium">Trung bình</option><option value="hard">Khó</option></select></label>
+                                        <label>Thời gian chuẩn bị (phút)<input name="prepTimeMinutes" type="number" min="0" value="0"></label>
+                                        <label>Thời gian nấu (phút)<input name="cookTimeMinutes" type="number" min="0" value="0"></label>
+                                        <label>Số khẩu phần<input name="servings" type="number" min="1" value="2"></label>
+                                        <label>Calo mỗi khẩu phần<input name="caloriesKcal" type="number" min="0"></label>
+                                        <label>Giá (VND)<input name="priceAmount" type="number" min="0" step="1000" value="0"></label>
+                                        <label class="chef-form-wide">Mô tả ngắn<textarea name="summary" rows="2" maxlength="10000" required></textarea></label>
+                                        <label class="chef-form-wide">Bí quyết đầu bếp<textarea name="chefTip" rows="2" maxlength="10000" required></textarea></label>
+                                        <label class="chef-form-wide">URL ảnh<input name="imageUrl" type="url" maxlength="2048" placeholder="https://..." required></label>
+                                        <p class="chef-form-hint chef-form-wide">Thêm ảnh thành phẩm, mô tả ngắn và bí quyết để trang công thức đầy đủ như mẫu.</p>
+                                    </div>
+                                    <div class="chef-repeat-section">
+                                        <div class="chef-repeat-heading"><h4>Nguyên liệu</h4><button class="btn btn-outline btn-small" type="button" data-add-ingredient>+ Thêm nguyên liệu</button></div>
+                                        <div data-ingredient-list></div>
+                                    </div>
+                                    <div class="chef-repeat-section">
+                                        <div class="chef-repeat-heading"><h4>Các bước thực hiện</h4><button class="btn btn-outline btn-small" type="button" data-add-step>+ Thêm bước</button></div>
+                                        <div data-step-list></div>
+                                    </div>
+                                    <p class="chef-form-hint">Công thức được lưu ở trạng thái bản nháp để quản trị viên duyệt.</p>
+                                    <p class="form-error hidden" data-recipe-error role="alert"></p>
+                                    <button class="btn" type="submit">Lưu bản nháp công thức</button>
+                                </form>
+                            </dialog>
+                        </section>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <dialog class="chef-dialog" data-lesson-dialog aria-labelledby="lesson-dialog-title">
+        <form class="chef-form" data-lesson-form>
+            <div class="chef-form-heading"><div><span class="eyebrow">Nội dung đào tạo</span><h2 id="lesson-dialog-title">Thêm bài học</h2></div><button class="icon-button" type="button" data-close-lesson aria-label="Đóng">×</button></div>
+            <label>Tên bài học<input name="title" maxlength="180" required></label>
+            <label>Mô tả<textarea name="description" rows="3" maxlength="10000"></textarea></label>
+            <label>Link video YouTube<input name="videoUrl" type="url" maxlength="2048" placeholder="https://www.youtube.com/watch?v=..."><small>Dán đường dẫn video YouTube có thể nhúng.</small></label>
+            <div class="chef-form-grid">
+                <label>Thời lượng (giây)<input name="durationSeconds" type="number" min="0" value="0"></label>
+                <label>Thứ tự bài học<input name="position" type="number" min="1" value="1" required></label>
+            </div>
+            <label class="chef-checkbox"><input name="isPreview" type="checkbox"> Cho phép học thử miễn phí</label>
+            <div class="chef-repeat-section">
+                <div class="chef-repeat-heading"><h4>Quiz sau bài học</h4><button class="btn btn-outline btn-small" type="button" data-add-quiz-question>+ Thêm câu hỏi</button></div>
+                <div data-quiz-question-list></div>
+                <p class="chef-form-hint">Để trống quiz nếu bài học chưa cần kiểm tra.</p>
+            </div>
+            <p class="form-error hidden" data-lesson-error role="alert"></p>
+            <div class="chef-dialog-actions"><button class="btn btn-outline" type="button" data-close-lesson>Đóng</button><button class="btn" type="submit">Thêm bài học</button></div>
+        </form>
+    </dialog>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script src="js/chef-dashboard.js"></script>
+</body>
+
+</html>

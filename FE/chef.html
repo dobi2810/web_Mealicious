@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Hồ sơ đầu bếp | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <nav class="detail-breadcrumb" aria-label="Đường dẫn">
+        <div class="container detail-breadcrumb-inner">
+            <a href="index.html">Trang chủ</a>
+            <span aria-hidden="true">›</span>
+            <a href="chefs.html">Đầu bếp</a>
+            <span aria-hidden="true">›</span>
+            <span data-chef-breadcrumb-title aria-current="page">Đang tải...</span>
+        </div>
+    </nav>
+    <main>
+        <section class="section" style="padding-top:0">
+            <div class="container">
+                <div class="profile-head chef-public-head"><img class="avatar" data-chef-avatar src="" alt="">
+                    <div><span class="eyebrow" data-chef-role>Đang tải hồ sơ đầu bếp...</span>
+                        <h1 data-chef-name>Đang tải...</h1>
+                        <p data-chef-title style="margin:4px 0;color:var(--muted);font-size:13px"></p>
+                    </div><button type="button" class="hidden" style="margin-left:auto" data-chef-follow>+ Theo dõi</button>
+                </div>
+                <p class="form-error hidden" data-chef-error role="alert"></p>
+                <div class="profile-stats">
+                    <div><strong data-chef-course-count>—</strong><span>Khóa học</span></div>
+                    <div><strong data-chef-recipe-count>—</strong><span>Công thức</span></div>
+                    <div><strong data-chef-experience>—</strong><span>Năm kinh nghiệm</span></div>
+                </div>
+                <div class="content-box">
+                    <h2>Giới thiệu</h2>
+                    <p data-chef-bio>Đang tải thông tin...</p>
+                </div>
+                <div class="section-head" style="margin-top:32px">
+                    <div><span class="eyebrow">Học cùng đầu bếp</span>
+                        <h2>Khóa học của đầu bếp</h2>
+                    </div>
+                </div>
+                <div class="grid-3" data-chef-courses></div>
+                <div class="section-head" style="margin-top:36px">
+                    <div><span class="eyebrow">Nội dung được chia sẻ</span>
+                        <h2>Công thức được chia sẻ</h2>
+                    </div>
+                </div>
+                <div class="grid-3" data-chef-recipes></div>
+            </div>
+        </section>
+    </main>
+    <div id="footer"></div>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script src="js/chef-public.js"></script>
+    <script>document.querySelectorAll(".nav a").forEach(a => { if (a.getAttribute("href") === "chefs.html") a.classList.add("active") });</script>
+</body>
+
+</html>

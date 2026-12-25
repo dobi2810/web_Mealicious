@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Thư viện công thức | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="page-heading">
+            <div class="container">
+                <div><span class="eyebrow">Thư viện cảm hứng</span>
+                    <h1>Thư viện công thức</h1>
+                    <p>Tìm cảm hứng cho bữa ăn tiếp theo với công thức rõ ràng, nguyên liệu dễ tìm và hướng dẫn từng
+                        bước.</p>
+                </div><img
+                    src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=700&q=85"
+                    alt="Món ăn tươi ngon">
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="toolbar"><input data-search-input placeholder="Bạn muốn nấu món gì hôm nay?"><select
+                        data-filter data-filter-type="recipes">
+                        <option value="all">Tất cả danh mục</option>
+                    </select><select data-difficulty-filter>
+                        <option value="all">Tất cả độ khó</option>
+                        <option value="Dễ">Dễ</option>
+                        <option value="Trung bình">Trung bình</option>
+                        <option value="Khó">Khó</option>
+                    </select></div>
+                <div class="grid-3" data-render="recipes"></div>
+                <div class="content-box">
+                    <h2>Chưa biết nấu món gì?</h2>
+                    <p>Hãy bắt đầu với một món đơn giản, chuẩn bị nguyên liệu tươi và tận hưởng quá trình nấu nướng.</p>
+                    <a class="btn" href="recipes.html">Khám phá công thức</a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand" href="index.html">Meal<span>icious</span></a>
+                    <p>Nấu ăn đơn giản, sống trọn đam mê. Khám phá công thức và học hỏi từ những đầu bếp giàu kinh
+                        nghiệm.</p>
+                </div>
+                <div>
+                    <h4>Khám phá</h4>
+                    <div class="footer-links"><a href="courses.html">Khóa học</a><a href="chefs.html">Đầu bếp</a><a
+                            href="recipes.html">Thư viện công thức</a></div>
+                </div>
+                <div>
+                    <h4>Dành cho bạn</h4>
+                    <div class="footer-links"><a class="profile-nav hidden" href="profile.html">Hồ sơ cá nhân</a><a
+                            href="login.html">Đăng nhập</a><a href="register.html">Đăng ký tài khoản</a><a
+                            href="recipes.html">Món ăn nổi bật</a></div>
+                </div>
+                <div>
+                    <h4>Liên hệ</h4>
+                    <p>hello@mealicious.example</p>
+                    <p>Đà Nẵng, Việt Nam</p>
+                </div>
+            </div>
+            <div class="copyright"></div>
+        </div>
+    </footer>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script>document.querySelectorAll(".nav a").forEach(a => { if (a.getAttribute("href") === "recipes.html") a.classList.add("active") });</script>
+</body>
+
+</html>

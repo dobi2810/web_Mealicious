@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Trang chủ | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="hero">
+            <div class="container">
+                <div class="hero-panel">
+                    <div class="hero-copy"><span class="eyebrow">Bếp nhà · Cảm hứng lớn</span>
+                        <h1>Nấu ăn đơn giản<br>& tinh tế</h1>
+                        <p>Khám phá công thức mới, học hỏi kỹ thuật từ đầu bếp chuyên nghiệp và biến mỗi bữa ăn thành
+                            một trải nghiệm đáng nhớ.</p>
+                        <div class="hero-buttons"><a class="btn" href="recipes.html">Khám phá công thức ↗</a><a
+                                class="btn btn-outline" href="courses.html">Xem khóa học</a></div>
+                    </div>
+                    <div class="hero-image"><img
+                            src="https://images.unsplash.com/photo-1556911220-e15b29be8c8f?auto=format&fit=crop&w=1200&q=90"
+                            alt="Đầu bếp đang chuẩn bị món ăn"></div>
+                </div>
+                <div class="quick-stats">
+                    <div><strong>Công thức</strong><span>Nguyên liệu và các bước nấu</span></div>
+                    <div><strong>Khóa học</strong><span>Bài học và tiến độ theo tài khoản</span></div>
+                    <div><strong>Đầu bếp</strong><span>Hồ sơ và nội dung được chia sẻ</span></div>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div><span class="eyebrow">Mỗi ngày một món ngon</span>
+                        <h2>Công thức mới</h2>
+                        <p>Các công thức đang được xuất bản trên Mealicious.</p>
+                    </div><a class="text-link" href="recipes.html">Xem tất cả công thức →</a>
+                </div>
+                <div class="grid-3" data-render="recipes"></div>
+            </div>
+        </section>
+        <section class="section soft">
+            <div class="container">
+                <div class="section-head">
+                    <div><span class="eyebrow">Học từ người giỏi</span>
+                        <h2>Khóa học mới</h2>
+                        <p>Các khóa học đã được xuất bản gần đây.</p>
+                    </div><a class="text-link" href="courses.html">Tất cả khóa học →</a>
+                </div>
+                <div class="grid-3" data-render="courses"></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <div class="section-head">
+                    <div><span class="eyebrow">Gặp gỡ người truyền cảm hứng</span>
+                        <h2>Đầu bếp của chúng tôi</h2>
+                        <p>Chia sẻ kiến thức, bí quyết và tình yêu ẩm thực.</p>
+                    </div><a class="text-link" href="chefs.html">Khám phá đội ngũ →</a>
+                </div>
+                <div class="grid-3" data-render="chefs"></div>
+            </div>
+        </section>
+        <section class="section soft">
+            <div class="container">
+                <div class="hero-panel">
+                    <div class="hero-copy"><span class="eyebrow">Bắt đầu hành trình</span>
+                        <h1>Mỗi căn bếp đều có thể tạo nên điều kỳ diệu.</h1>
+                        <p>Chọn một công thức, thử một kỹ thuật mới và tận hưởng niềm vui nấu nướng mỗi ngày.</p><a
+                            class="btn" href="recipes.html">Bắt đầu ngay ↗</a>
+                    </div>
+                    <div class="hero-image"><img
+                            src="https://images.unsplash.com/photo-1498837167922-ddd27525d352?auto=format&fit=crop&w=1000&q=85"
+                            alt="Nguyên liệu tươi ngon"></div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="footer"></div>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script>document.querySelectorAll(".nav a").forEach(a => { if (a.getAttribute("href") === "index.html") a.classList.add("active") });</script>
+</body>
+
+</html>

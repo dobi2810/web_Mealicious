@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Hồ sơ đầu bếp | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <main class="chef-profile-page">
+        <section class="chef-profile-hero">
+            <div class="container chef-profile-hero-inner">
+                <div><span class="eyebrow">Không gian của bạn</span><h1>Hồ sơ đầu bếp</h1>
+                    <p>Giới thiệu câu chuyện, kinh nghiệm và những nội dung bạn chia sẻ cùng cộng đồng.</p></div>
+                <div class="chef-profile-hero-icon" aria-hidden="true"></div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container">
+                <article class="chef-profile-card">
+                    <img class="chef-profile-avatar" data-chef-profile-avatar src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=300&q=85" alt="Ảnh đại diện đầu bếp">
+                    <div class="chef-profile-identity">
+                        <span class="eyebrow">Hồ sơ chuyên gia</span>
+                        <h2 data-chef-profile-name>Đang tải hồ sơ...</h2>
+                        <p data-chef-profile-title></p>
+                        <p class="chef-profile-email" data-chef-profile-email></p>
+                    </div>
+                    <div class="chef-profile-actions">
+                        <a class="btn btn-outline" href="chef-dashboard.html">Kênh đầu bếp</a>
+                        <button class="btn" type="button" data-edit-chef-profile>Chỉnh sửa hồ sơ</button>
+                    </div>
+                </article>
+                <div class="chef-profile-stats">
+                    <div><strong data-chef-profile-years>—</strong><span>Năm kinh nghiệm</span></div>
+                    <div><strong data-chef-profile-recipe-count>—</strong><span>Công thức</span></div>
+                    <div><strong data-chef-profile-course-count>—</strong><span>Khóa học</span></div>
+                    <div><strong data-chef-profile-published>—</strong><span>Nội dung đã xuất bản</span></div>
+                </div>
+                <form class="chef-form chef-profile-form hidden" data-chef-profile-form>
+                    <div class="chef-form-heading"><div><span class="eyebrow">Thông tin công khai</span><h2>Chỉnh sửa hồ sơ đầu bếp</h2></div>
+                        <button class="icon-button" type="button" data-cancel-chef-profile aria-label="Đóng">×</button></div>
+                    <div class="chef-form-grid">
+                        <label>Họ và tên<input name="name" maxlength="120" required></label>
+                        <label>Chức danh<input name="title" maxlength="160" required placeholder="Ví dụ: Bếp trưởng · Ẩm thực Ý"></label>
+                        <label>Số năm kinh nghiệm<input name="yearsExperience" type="number" min="0"></label>
+                        <label>URL ảnh đại diện<input name="avatarUrl" type="url" maxlength="2048" placeholder="https://..."></label>
+                        <label class="chef-form-wide">Giới thiệu<textarea name="bio" rows="5" maxlength="10000" placeholder="Chia sẻ phong cách nấu ăn, kinh nghiệm và điều bạn muốn học viên biết..."></textarea></label>
+                    </div>
+                    <p class="form-error hidden" data-chef-profile-error role="alert"></p>
+                    <div class="chef-dialog-actions"><button class="btn btn-outline" type="button" data-cancel-chef-profile>Hủy</button><button class="btn" type="submit">Lưu hồ sơ</button></div>
+                </form>
+                <section class="chef-profile-bio content-box">
+                    <span class="eyebrow">Câu chuyện của tôi</span>
+                    <h2>Xin chào, tôi là <span data-chef-profile-first-name>đầu bếp</span></h2>
+                    <p data-chef-profile-bio>Đầu bếp chưa cập nhật phần giới thiệu.</p>
+                </section>
+                <div class="chef-profile-content-head">
+                    <div><span class="eyebrow">Dấu ấn của tôi</span><h2>Nội dung đã chia sẻ</h2></div>
+                    <a class="btn btn-outline" href="chef-dashboard.html">Quản lý nội dung</a>
+                </div>
+                <div class="chef-profile-content-grid">
+                    <section class="chef-profile-content-box"><h3>Khóa học</h3><div data-chef-profile-courses><p class="notice">Đang tải...</p></div></section>
+                    <section class="chef-profile-content-box"><h3>Công thức</h3><div data-chef-profile-recipes><p class="notice">Đang tải...</p></div></section>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="footer"></div>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script src="js/chef-profile.js"></script>
+</body>
+
+</html>

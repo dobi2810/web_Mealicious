@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Quản trị | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <main class="admin-page">
+        <section class="admin-hero">
+            <div class="container admin-hero-inner">
+                <div>
+                    <span class="eyebrow">Mealicious · quản trị hệ thống</span>
+                    <h1>Bảng điều khiển</h1>
+                    <p>Quản lý tài khoản, khóa học và công thức.</p>
+                </div>
+                <button class="btn btn-outline" type="button" data-admin-refresh>Tải lại dữ liệu</button>
+            </div>
+        </section>
+
+        <section class="section">
+            <div class="container">
+                <div class="notice hidden" data-admin-alert role="alert"></div>
+                <div class="admin-workspace">
+                    <nav class="admin-tabs" aria-label="Khu vực quản trị">
+                        <button class="admin-tab active" type="button" data-admin-tab="users">Tài khoản</button>
+                        <button class="admin-tab" type="button" data-admin-tab="courses">Khóa học</button>
+                        <button class="admin-tab" type="button" data-admin-tab="recipes">Công thức</button>
+                    </nav>
+
+                    <section class="admin-panel" data-admin-panel="users">
+                        <div class="admin-panel-heading">
+                            <div><span class="eyebrow">Thành viên</span><h2>Quản lý tài khoản</h2></div>
+                            <input class="admin-search" type="search" placeholder="Tìm tên hoặc email..." aria-label="Tìm tài khoản" data-admin-search="users">
+                        </div>
+                        <div class="admin-table-wrap" data-admin-list="users"><p class="notice">Chọn mục Tài khoản để tải dữ liệu.</p></div>
+                    </section>
+
+                    <section class="admin-panel hidden" data-admin-panel="recipes">
+                        <div class="admin-panel-heading">
+                            <div><span class="eyebrow">Kiểm duyệt</span><h2>Công thức</h2></div>
+                            <input class="admin-search" type="search" placeholder="Tìm tên, danh mục hoặc đầu bếp..." aria-label="Tìm công thức" data-admin-search="recipes">
+                        </div>
+                        <div class="admin-table-wrap" data-admin-list="recipes"><p class="notice">Chọn mục Công thức để tải dữ liệu.</p></div>
+                    </section>
+
+                    <section class="admin-panel hidden" data-admin-panel="courses">
+                        <div class="admin-panel-heading">
+                            <div><span class="eyebrow">Kiểm duyệt</span><h2>Khóa học</h2></div>
+                            <input class="admin-search" type="search" placeholder="Tìm tên, danh mục hoặc đầu bếp..." aria-label="Tìm khóa học" data-admin-search="courses">
+                        </div>
+                        <div class="admin-table-wrap" data-admin-list="courses"><p class="notice">Chọn mục Khóa học để tải dữ liệu.</p></div>
+                    </section>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div id="footer"></div>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+
+</html>

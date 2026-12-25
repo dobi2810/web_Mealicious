@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Thanh toán thành công | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="payment-flow-page">
+    <main class="payment-flow-main payment-success-main">
+        <section class="payment-flow-card payment-success-card hidden" data-success-content
+            aria-labelledby="payment-success-title">
+            <div class="payment-success-icon" aria-hidden="true">✓</div>
+            <h1 id="payment-success-title">Thanh toán &amp; Ghi danh thành công!</h1>
+            <p class="payment-success-intro">Chúc mừng bạn đã sở hữu trọn vẹn khóa học. Toàn bộ bài học và
+                công thức nấu ăn đã được mở khóa trong tài khoản của bạn.</p>
+
+            <div class="payment-order-details payment-success-details">
+                <div class="payment-order-row"><span>Mã đơn hàng:</span><strong data-success-order-id>—</strong></div>
+                <div class="payment-order-row"><span>Khóa học:</span><strong data-success-course>—</strong></div>
+                <div class="payment-order-row"><span>Đầu bếp:</span><strong data-success-chef>—</strong></div>
+                <div class="payment-order-row"><span>Số tiền thanh toán:</span><strong class="payment-success-amount" data-success-amount>—</strong></div>
+                <div class="payment-order-row"><span>Thời gian thanh toán:</span><strong data-success-paid-at>—</strong></div>
+                <div class="payment-order-row"><span>Trạng thái ghi danh:</span><strong class="payment-success-status" data-success-enrollment-status>Đã kích hoạt (Active)</strong></div>
+            </div>
+
+            <nav class="payment-success-actions" aria-label="Điều hướng sau thanh toán">
+                <a class="btn" data-success-course-link href="courses.html">Vào khóa học →</a>
+                <a class="btn btn-outline" href="profile.html">Hồ sơ của tôi</a>
+                <a class="btn btn-outline" href="index.html">Trang chủ</a>
+            </nav>
+        </section>
+        <section class="payment-flow-card payment-flow-state" data-success-loading aria-live="polite">
+            <p>Đang xác nhận kết quả thanh toán...</p>
+        </section>
+        <section class="payment-flow-card payment-flow-state hidden" data-success-error role="alert"></section>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/payment.js"></script>
+</body>
+
+</html>

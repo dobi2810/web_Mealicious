@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#5c3720">
+    <title>Đăng ký | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="section auth-section">
+            <div class="container">
+                <div class="form-card auth-card"><span class="eyebrow">Bắt đầu hành trình</span>
+                    <h1 class="auth-title">Tạo tài khoản Mealicious</h1>
+                    <p class="auth-intro">Đăng ký để theo dõi khóa học và lưu lại những công thức bạn yêu thích.</p>
+                    <form data-register-form><label for="full-name">Họ và tên</label><input id="full-name" name="name"
+                            type="text" placeholder="Nhập họ và tên" autocomplete="name" required minlength="2"><label
+                            for="register-email">Email</label><input id="register-email" name="email" type="email"
+                            placeholder="ban@example.com" autocomplete="email" required><label
+                            for="register-password">Mật khẩu</label><input id="register-password" name="password"
+                            type="password" placeholder="Tối thiểu 8 ký tự, gồm chữ và số" autocomplete="new-password"
+                            required minlength="8"><label
+                            for="confirm-password">Xác nhận mật khẩu</label><input
+                            id="confirm-password" name="confirmPassword" type="password" placeholder="Nhập lại mật khẩu"
+                            autocomplete="new-password" required minlength="8">
+                        <p class="form-error hidden" data-form-error role="alert"></p><button class="btn"
+                            type="submit">Tạo tài khoản</button>
+                    </form>
+                    <p class="form-switch">Đã có tài khoản? <a href="login.html" data-auth-return-link>Đăng nhập</a></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand" href="index.html">Meal<span>icious</span></a>
+                    <p>Nấu ăn đơn giản, sống trọn đam mê. Khám phá công thức và học hỏi từ những đầu bếp giàu kinh
+                        nghiệm.</p>
+                </div>
+                <div>
+                    <h4>Khám phá</h4>
+                    <div class="footer-links"><a href="courses.html">Khóa học</a><a href="chefs.html">Đầu bếp</a><a
+                            href="recipes.html">Thư viện công thức</a></div>
+                </div>
+                <div>
+                    <h4>Dành cho bạn</h4><a class="profile-nav hidden" href="profile.html">Hồ sơ cá nhân</a>
+                    <div class="footer-links"><a href="login.html">Đăng nhập</a><a href="register.html">Đăng ký tài
+                            khoản</a><a href="recipes.html">Món ăn nổi bật</a></div>
+                </div>
+                <div>
+                    <h4>Liên hệ</h4>
+                    <p>hello@mealicious.example</p>
+                    <p>Đà Nẵng, Việt Nam</p>
+                </div>
+            </div>
+            <div class="copyright"></div>
+        </div>
+    </footer>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Đơn hàng thanh toán | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="payment-flow-page">
+    <main class="payment-flow-main">
+        <section class="payment-flow-card hidden" data-payment-content aria-labelledby="payment-page-title">
+            <div class="payment-important-note">
+                <strong>⚠ Thông báo quan trọng</strong>
+                <p>Đây là cổng thanh toán mô phỏng phục vụ đồ án Mealicious. Không phát sinh giao dịch tiền thật
+                    và không yêu cầu chuyển tiền từ tài khoản ngân hàng.</p>
+            </div>
+
+            <h1 id="payment-page-title">Đơn hàng thanh toán khóa học</h1>
+
+            <section class="payment-countdown" aria-label="Thời gian thanh toán">
+                <span>Thời gian còn lại để hoàn tất</span>
+                <strong data-payment-timer>--:--</strong>
+                <small data-payment-timer-message>Đơn hàng sẽ tự động hết hạn khi hết thời gian.</small>
+            </section>
+
+            <p class="form-error hidden" data-payment-error role="alert"></p>
+
+            <div class="payment-order-details">
+                <div class="payment-order-row"><span>Mã đơn hàng:</span><strong data-payment-order-id>—</strong></div>
+                <div class="payment-order-row"><span>Khóa học:</span><strong data-payment-course>—</strong></div>
+                <div class="payment-order-row"><span>Giảng viên:</span><strong data-payment-chef>—</strong></div>
+                <div class="payment-order-row"><span>Tài khoản học viên:</span><strong data-payment-email>—</strong></div>
+                <div class="payment-order-row payment-order-total"><span>Số tiền thanh toán:</span><strong data-payment-amount>—</strong></div>
+                <div class="payment-order-row"><span>Cổng thanh toán:</span><strong><span class="payment-gateway-badge">Mock Gateway Sandbox</span></strong></div>
+            </div>
+
+            <fieldset class="payment-method">
+                <legend>Phương thức mô phỏng</legend>
+                <p>Lựa chọn này chỉ xác nhận giao dịch thanh toán phục vụ kiểm thử hệ thống.</p>
+                <label><input type="radio" name="payment-method" value="sandbox-wallet" checked>
+                    Ví điện tử mô phỏng (Mealicious Sandbox Wallet)</label>
+            </fieldset>
+
+            <p class="payment-action-status" data-payment-action-status aria-live="polite"></p>
+            <div class="payment-flow-actions">
+                <button class="payment-confirm-button" type="button" data-payment-confirm disabled>
+                    ✓ Xác nhận thanh toán mô phỏng
+                </button>
+                <button class="payment-cancel-button" type="button" data-payment-cancel disabled>
+                    Hủy đơn &amp; Quay lại khóa học
+                </button>
+            </div>
+        </section>
+
+        <section class="payment-flow-card payment-flow-state" data-payment-loading aria-live="polite">
+            <p>Đang tải thông tin đơn hàng...</p>
+        </section>
+        <section class="payment-flow-card payment-flow-state hidden" data-payment-error-state role="alert"></section>
+    </main>
+    <script src="js/main.js"></script>
+    <script src="js/payment.js"></script>
+</body>
+
+</html>

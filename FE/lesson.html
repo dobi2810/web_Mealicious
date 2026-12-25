@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<!--[if lt IE 7]>      <html class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
+<!--[if IE 7]>         <html class="no-js lt-ie9 lt-ie8"> <![endif]-->
+<!--[if IE 8]>         <html class="no-js lt-ie9"> <![endif]-->
+<!--[if gt IE 8]>      <html class="no-js"> <!--<![endif]-->
+<html lang="vi">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#26382f">
+    <title>Lớp học | Mealicious</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <div id="header"></div>
+    <main>
+        <section class="page-heading">
+            <div class="container">
+                <div><span class="eyebrow" data-lesson-course>Đang tải khóa học...</span>
+                    <h1 data-lesson-title>Đang tải bài học...</h1>
+                    <p data-lesson-description></p>
+                </div>
+            </div>
+        </section>
+        <section class="section">
+            <div class="container lesson-layout">
+                <div>
+                    <div class="video-placeholder">
+                        <iframe class="hidden" data-lesson-youtube title="Video bài học"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        <p data-video-empty class="notice">Bài học chưa có video.</p>
+                    </div>
+                    <div class="content-box">
+                        <span class="eyebrow" data-lesson-position></span>
+                        <h2 data-lesson-heading></h2>
+                        <p data-lesson-body></p>
+                        <p class="form-error hidden" data-lesson-error role="alert"></p>
+                        <button type="button" class="hidden" data-lesson-complete>✓ Đánh dấu hoàn thành</button>
+                        <span data-lesson-progress></span>
+                        <div class="hidden" data-lesson-quiz></div>
+                        <a class="btn btn-outline" data-course-link href="courses.html">Quay lại khóa học</a>
+                        <div data-lesson-materials></div>
+                    </div>
+                </div>
+                <aside class="side-card">
+                    <h3>Nội dung khóa học</h3>
+                    <div class="lesson-list" data-course-lessons><p class="notice">Đang tải bài học...</p></div>
+                </aside>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div><a class="brand" href="index.html">Meal<span>icious</span></a>
+                    <p>Nấu ăn đơn giản, sống trọn đam mê. Khám phá công thức và học hỏi từ những đầu bếp giàu kinh
+                        nghiệm.</p>
+                </div>
+                <div>
+                    <h4>Khám phá</h4>
+                    <div class="footer-links"><a href="courses.html">Khóa học</a><a href="chefs.html">Đầu bếp</a><a
+                            href="recipes.html">Thư viện công thức</a></div>
+                </div>
+                <div>
+                    <h4>Dành cho bạn</h4>
+                    <div class="footer-links"><a class="profile-nav hidden" href="profile.html">Hồ sơ cá nhân</a><a
+                            href="login.html">Đăng nhập</a><a href="register.html">Đăng ký tài khoản</a><a
+                            href="recipes.html">Món ăn nổi bật</a></div>
+                </div>
+                <div>
+                    <h4>Liên hệ</h4>
+                    <p>hello@mealicious.example</p>
+                    <p>Đà Nẵng, Việt Nam</p>
+                </div>
+            </div>
+            <div class="copyright"></div>
+        </div>
+    </footer>
+    <div class="toast" role="status"></div>
+    <script src="js/main.js"></script>
+    <script src="js/lesson.js"></script>
+    <script>document.querySelectorAll(".nav a").forEach(a => { if (a.getAttribute("href") === "courses.html") a.classList.add("active") });</script>
+</body>
+
+</html>
